@@ -1,3 +1,21 @@
-.DS_Store
-/target
+# Rust build output
+/target/
+
+# Keep Cargo.lock for applications; ignore for libraries if preferred.
+# This project currently ignores it:
 /Cargo.lock
+
+# macOS
+.DS_Store
+
+# IDE/editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs and temp files
+*.log
+tmp/
+temp/
